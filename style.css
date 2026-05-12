@@ -1,0 +1,50 @@
+:root{
+  --bg:#f6fbff;
+  --card:#fff;
+  --text:#0b2340;
+  --muted:#6f8599;
+  --accent:#2d7cff;
+  --accent-2:#7be3b6;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Segoe UI,Roboto,Arial;
+  background:linear-gradient(180deg,var(--bg),#eef7ff);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+.app{max-width:980px;margin:28px auto;padding:18px}
+.top{text-align:center;margin-bottom:16px}
+h1{margin:0;font-size:1.6rem}
+.muted{color:var(--muted)}
+.card{
+  background:var(--card);
+  border-radius:12px;
+  padding:14px;
+  box-shadow:0 8px 28px rgba(11,35,80,0.06);
+  margin-bottom:14px;
+}
+.form-card label{display:block;margin-bottom:10px;font-weight:600}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.row.small .row{gap:8px}
+input[type="text"], input[type="number"], select, input[type="file"], textarea{
+  width:100%;
+  padding:8px 10px;border-radius:8px;border:1px solid #e4eefb;font-size:14px;
+}
+.form-card .row{margin-bottom:10px}
+.actions{display:flex;gap:10px;margin-top:6px}
+button{padding:10px 12px;border-radius:8px;border:none;cursor:pointer;background:#eef6ff}
+button.primary{background:var(--accent);color:#fff}
+.small-btn{padding:8px 10px;border-radius:8px;border:1px solid #e6f0ff;background:#fff;cursor:pointer}
+.output-card .plan-area{margin-top:8px}
+.plan{padding:12px;border-radius:10px;border:1px solid #eef6ff;background:linear-gradient(180deg,#fff,#fbfdff)}
+.plan h3{margin:0 0 8px 0}
+.plan .sub{color:var(--muted);font-size:13px;margin-bottom:8px}
+.step{margin-bottom:10px}
+.tag{display:inline-block;background:#eef6ff;color:var(--accent);padding:4px 8px;border-radius:8px;margin-right:6px;font-weight:600;font-size:13px}
+.resource-list{margin:6px 0 0 0;padding-left:18px}
+.footer{text-align:center;margin-top:10px}
+@media (max-width:900px){
+  .row{flex-direction:column}
+}
